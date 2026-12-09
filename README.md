@@ -8,6 +8,7 @@ The network was designed and configured in Cisco Packet Tracer to practice funda
 
 ## Network Topology
 
+![Enterprise LAN Network Topology](Enterprise%20LAN%20Design%20%26%20Branch%20Connectivity.png)
 - 2 × Cisco 2911 Routers
 - 3 × Cisco 2960 Switches
 - 4 × End Devices (PCs)
